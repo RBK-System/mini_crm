@@ -137,14 +137,6 @@ pip install customtkinter requests
 python app.py
 ```
 
----
-
-## 📸 Screenshots
-
-> Adicione imagens da interface aqui (cards, histórico, exportação CSV).
-
----
-
 ## 🎯 Objetivo do Projeto
 
 Este projeto foi desenvolvido com foco em:
